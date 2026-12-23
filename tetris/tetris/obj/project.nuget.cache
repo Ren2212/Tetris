@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "dgSpecHash": "uvdFd7XS/rKsIqQ/NfAnR96fjFF/P7814sXEyeOl1GJBNS15VcXnei0eteVqtmq6FoJ0ghvx2jQ+pDriGjtQTw==",
+  "success": false,
+  "projectFilePath": "C:\\Users\\rusho\\OneDrive\\Desktop\\c#\\Group project\\tetris\\tetris\\tetris.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.NETCore.App.Host.win-x64. No packages exist with this id in source(s): Microsoft Visual Studio Offline Packages",
+      "libraryId": "Microsoft.NETCore.App.Host.win-x64",
+      "targetGraphs": [
+        "net5.0-windows7.0"
+      ]
+    }
+  ]
+}
